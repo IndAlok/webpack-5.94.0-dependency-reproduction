@@ -1,0 +1,214 @@
+[
+  {
+    "name": "webpack",
+    "url": "https://registry.npmjs.org/webpack",
+    "retrievedAt": "2026-12-10T12:24:38.090Z",
+    "status": 200,
+    "sha256": "c20b69e900ea07df8257bc2d60fadeeacd96c083b404d0f461f74814b120250e",
+    "rows": [
+      {
+        "version": "5.94.0",
+        "cachedPublishedAt": "2024-08-22T13:04:22.119Z",
+        "livePublishedAt": "2024-08-22T13:04:22.119Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {
+          "acorn": "^8.7.1",
+          "events": "^3.2.0",
+          "tapable": "^2.1.1",
+          "neo-async": "^2.6.2",
+          "watchpack": "^2.4.1",
+          "mime-types": "^2.1.27",
+          "graceful-fs": "^4.2.11",
+          "browserslist": "^4.21.10",
+          "eslint-scope": "5.1.1",
+          "schema-utils": "^3.2.0",
+          "@types/estree": "^1.0.5",
+          "loader-runner": "^4.2.0",
+          "glob-to-regexp": "^0.4.1",
+          "es-module-lexer": "^1.2.1",
+          "webpack-sources": "^3.2.3",
+          "enhanced-resolve": "^5.17.1",
+          "@webassemblyjs/ast": "^1.12.1",
+          "chrome-trace-event": "^1.0.2",
+          "terser-webpack-plugin": "^5.3.10",
+          "acorn-import-attributes": "^1.9.5",
+          "@webassemblyjs/wasm-edit": "^1.12.1",
+          "@webassemblyjs/wasm-parser": "^1.12.1",
+          "json-parse-even-better-errors": "^2.3.1"
+        },
+        "liveKinds": {
+          "dependencies": 23,
+          "devDependencies": 78,
+          "peerDependencies": 0,
+          "optionalDependencies": 0
+        },
+        "cacheRootFieldsAgree": true
+      }
+    ]
+  },
+  {
+    "name": "escalade",
+    "url": "https://registry.npmjs.org/escalade",
+    "retrievedAt": "2026-12-10T12:24:37.665Z",
+    "status": 200,
+    "sha256": "b95ed47ddf806ff7f923a60d280a83dae369c6e17f4bf032c78ef4c86fede9cc",
+    "rows": [
+      {
+        "version": "3.1.2",
+        "cachedPublishedAt": "2024-02-05T16:31:59.413Z",
+        "livePublishedAt": "2024-02-05T16:31:59.413Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      },
+      {
+        "version": "3.2.0",
+        "cachedPublishedAt": "2024-08-29T22:59:36.690Z",
+        "livePublishedAt": "2024-08-29T22:59:36.690Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      }
+    ]
+  },
+  {
+    "name": "picocolors",
+    "url": "https://registry.npmjs.org/picocolors",
+    "retrievedAt": "2026-12-10T12:24:37.579Z",
+    "status": 200,
+    "sha256": "6d25362e0a56809b0bd10cabc19426363c8f9f10883c4b0d4242c7d8e0767ad9",
+    "rows": [
+      {
+        "version": "1.0.1",
+        "cachedPublishedAt": "2024-05-14T02:44:16.014Z",
+        "livePublishedAt": "2024-05-14T02:44:16.014Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      },
+      {
+        "version": "1.1.0",
+        "cachedPublishedAt": "2024-09-02T23:46:31.018Z",
+        "livePublishedAt": "2024-09-02T23:46:31.018Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      }
+    ]
+  },
+  {
+    "name": "electron-to-chromium",
+    "url": "https://registry.npmjs.org/electron-to-chromium",
+    "retrievedAt": "2026-12-10T12:24:38.749Z",
+    "status": 200,
+    "sha256": "354476f087a546aa0815f461e0c9e5b175aedb48fdb807782961ce6b8ff6f60d",
+    "rows": [
+      {
+        "version": "1.5.15",
+        "cachedPublishedAt": "2024-09-05T18:02:24.965Z",
+        "livePublishedAt": "2024-09-05T18:02:24.965Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      },
+      {
+        "version": "1.5.16",
+        "cachedPublishedAt": "2024-09-06T06:02:27.832Z",
+        "livePublishedAt": "2024-09-06T06:02:27.832Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      }
+    ]
+  },
+  {
+    "name": "caniuse-lite",
+    "url": "https://registry.npmjs.org/caniuse-lite",
+    "retrievedAt": "2026-12-10T12:24:38.219Z",
+    "status": 200,
+    "sha256": "ca88d6c2f09f23c646cba9b9ed2a851e8c863d09685e8a5677b3c5d54dcfcc1c",
+    "rows": [
+      {
+        "version": "1.0.30001657",
+        "cachedPublishedAt": "2024-09-05T06:48:31.650Z",
+        "livePublishedAt": "2024-09-05T06:48:31.650Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      },
+      {
+        "version": "1.0.30001658",
+        "cachedPublishedAt": "2024-09-06T06:48:39.267Z",
+        "livePublishedAt": "2024-09-06T06:48:39.267Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      }
+    ]
+  },
+  {
+    "name": "eslint-scope",
+    "url": "https://registry.npmjs.org/eslint-scope",
+    "retrievedAt": "2026-12-10T12:24:37.713Z",
+    "status": 200,
+    "sha256": "5957d93e397750c2c1e3e6a88bf59fc4fcd5ce310705860bf7af35d6fb8d8118",
+    "rows": [
+      {
+        "version": "5.1.1",
+        "cachedPublishedAt": "2020-09-12T18:29:01.228Z",
+        "livePublishedAt": "2020-09-12T18:29:01.228Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {
+          "esrecurse": "^4.3.0",
+          "estraverse": "^4.1.1"
+        }
+      }
+    ]
+  },
+  {
+    "name": "esrecurse",
+    "url": "https://registry.npmjs.org/esrecurse",
+    "retrievedAt": "2026-12-10T12:24:37.609Z",
+    "status": 200,
+    "sha256": "b9bcc22faf9a8e2ba8ec173cb9d0d4c7b43abe0841c687dd6a48a8e95299d275",
+    "rows": [
+      {
+        "version": "4.3.0",
+        "cachedPublishedAt": "2020-08-31T18:21:44.794Z",
+        "livePublishedAt": "2020-08-31T18:21:44.794Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {
+          "estraverse": "^5.2.0"
+        }
+      }
+    ]
+  },
+  {
+    "name": "estraverse",
+    "url": "https://registry.npmjs.org/estraverse",
+    "retrievedAt": "2026-12-10T12:24:37.686Z",
+    "status": 200,
+    "sha256": "0a4b62c31e053c088a14e926525c3d9b39742feaa391df9ba2d44e56238ea941",
+    "rows": [
+      {
+        "version": "4.3.0",
+        "cachedPublishedAt": "2019-08-13T22:08:56.155Z",
+        "livePublishedAt": "2019-08-13T22:08:56.155Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      },
+      {
+        "version": "5.2.0",
+        "cachedPublishedAt": "2020-08-05T15:55:30.448Z",
+        "livePublishedAt": "2020-08-05T15:55:30.448Z",
+        "sameTimestamp": true,
+        "sameRegularDependencies": true,
+        "dependencies": {}
+      }
+    ]
+  }
+]

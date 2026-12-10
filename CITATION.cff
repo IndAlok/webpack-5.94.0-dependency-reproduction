@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite this research software and the exact commit you used. Cite the referenced ACM Queue article separately for the original claim."
+type: software
+title: "Counting webpack’s possible dependency trees"
+authors:
+  - name: "IndAlok"
+    website: "https://github.com/IndAlok"
+repository-code: "https://github.com/IndAlok/webpack-5.94.0-dependency-reproduction"
+date-released: 2026-12-10
+references:
+  - type: article
+    title: "The Surprise of Multiple Dependency Graphs"
+    authors:
+      - family-names: "Anugerah"
+        given-names: "Josie"
+      - family-names: "Martin-Jones"
+        given-names: "Eve"
+    journal: "ACM Queue"
+    year: 2025
+    volume: 23
+    issue: 1
+    start: 64
+    end: 84
+    doi: "10.1145/3723000"

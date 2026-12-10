@@ -1,0 +1,295 @@
+{
+  "nearestExports": [
+    {
+      "cutoff": "2024-08-22T23:59:59Z",
+      "atOrBefore": "2024-08-19T21:00:43.354481Z",
+      "atOrAfter": "2024-08-29T04:39:16.121656Z",
+      "modelAWithLaterExportMembership": "2049939597975288083803708613807038267392000"
+    },
+    {
+      "cutoff": "2024-08-29T23:59:59Z",
+      "atOrBefore": "2024-08-29T04:39:16.121656Z",
+      "atOrAfter": "2024-09-02T21:00:45.355914Z",
+      "modelAWithLaterExportMembership": "3653927507168110175110513878637759829114880"
+    },
+    {
+      "cutoff": "2024-09-02T23:59:59Z",
+      "atOrBefore": "2024-09-02T21:00:45.355914Z",
+      "atOrAfter": "2024-09-09T21:00:43.146231Z",
+      "modelAWithLaterExportMembership": "5993895546939351940290462103807743366266880"
+    },
+    {
+      "cutoff": "2024-09-05T23:59:59Z",
+      "atOrBefore": "2024-09-02T21:00:45.355914Z",
+      "atOrAfter": "2024-09-09T21:00:43.146231Z",
+      "modelAWithLaterExportMembership": "6184188708557271784156744093862017514864640"
+    },
+    {
+      "cutoff": "2024-09-06T23:59:59Z",
+      "atOrBefore": "2024-09-02T21:00:45.355914Z",
+      "atOrAfter": "2024-09-09T21:00:43.146231Z",
+      "modelAWithLaterExportMembership": "6309187610774883930077429434726917120983040"
+    }
+  ],
+  "comparedExports": [
+    {
+      "snapshot": "2024-08-19T21:00:43.354481Z",
+      "exportedVersionRows": 9087,
+      "publicationFilteredCacheRows": 9087,
+      "matchWithoutAdjustingMembership": true,
+      "rowsPublishedAfterExportLabel": [],
+      "equalMembershipAfterAdjustment": true,
+      "equalOneSecondPublicationTimes": true,
+      "equalMillisecondPublicationTimes": false,
+      "matchedMembershipWithCachedRequirements": null,
+      "exportTimeCutoffWithCachedRequirements": null
+    },
+    {
+      "snapshot": "2024-08-29T04:39:16.121656Z",
+      "exportedVersionRows": 9099,
+      "publicationFilteredCacheRows": 9099,
+      "matchWithoutAdjustingMembership": true,
+      "rowsPublishedAfterExportLabel": [],
+      "equalMembershipAfterAdjustment": true,
+      "equalOneSecondPublicationTimes": true,
+      "equalMillisecondPublicationTimes": false,
+      "matchedMembershipWithCachedRequirements": "2089072935430093322489623372146010258145280",
+      "exportTimeCutoffWithCachedRequirements": "2089072935430093322489623372146010258145280"
+    },
+    {
+      "snapshot": "2024-09-02T21:00:45.355914Z",
+      "exportedVersionRows": 9107,
+      "publicationFilteredCacheRows": 9106,
+      "matchWithoutAdjustingMembership": false,
+      "rowsPublishedAfterExportLabel": [
+        [
+          "picocolors",
+          "1.1.0",
+          "2024-09-02T23:46:31.018Z"
+        ]
+      ],
+      "equalMembershipAfterAdjustment": true,
+      "equalOneSecondPublicationTimes": true,
+      "equalMillisecondPublicationTimes": false,
+      "matchedMembershipWithCachedRequirements": "5993895546939351940290462103807743366266880",
+      "exportTimeCutoffWithCachedRequirements": "3757000430271165291107783172758744491622400"
+    },
+    {
+      "snapshot": "2024-09-09T21:00:43.146231Z",
+      "exportedVersionRows": 9125,
+      "publicationFilteredCacheRows": 9125,
+      "matchWithoutAdjustingMembership": true,
+      "rowsPublishedAfterExportLabel": [],
+      "equalMembershipAfterAdjustment": true,
+      "equalOneSecondPublicationTimes": true,
+      "equalMillisecondPublicationTimes": false,
+      "matchedMembershipWithCachedRequirements": "6677357696099567844298649782312745608151040",
+      "exportTimeCutoffWithCachedRequirements": "6677357696099567844298649782312745608151040"
+    }
+  ],
+  "requirementPartitionCoverage": {
+    "earliest": "2026-01-05",
+    "latest": "2026-11-30",
+    "targetDateRange": [
+      "2024-08-19",
+      "2024-09-09"
+    ],
+    "partitionsInTargetRange": 0,
+    "rowsInTargetRange": 0
+  },
+  "comparedKeyReleases": [
+    {
+      "name": "caniuse-lite",
+      "version": "1.0.30001657",
+      "publishedAt": "2024-09-05T06:48:31Z",
+      "cachedPublishedAt": "2024-09-05T06:48:31.650Z",
+      "seenIn": [
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "caniuse-lite",
+      "version": "1.0.30001658",
+      "publishedAt": "2024-09-06T06:48:39Z",
+      "cachedPublishedAt": "2024-09-06T06:48:39.267Z",
+      "seenIn": [
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "electron-to-chromium",
+      "version": "1.5.15",
+      "publishedAt": "2024-09-05T18:02:24Z",
+      "cachedPublishedAt": "2024-09-05T18:02:24.965Z",
+      "seenIn": [
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "electron-to-chromium",
+      "version": "1.5.16",
+      "publishedAt": "2024-09-06T06:02:27Z",
+      "cachedPublishedAt": "2024-09-06T06:02:27.832Z",
+      "seenIn": [
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "escalade",
+      "version": "3.1.2",
+      "publishedAt": "2024-02-05T16:31:59Z",
+      "cachedPublishedAt": "2024-02-05T16:31:59.413Z",
+      "seenIn": [
+        "2024-08-19T21:00:43.354481Z",
+        "2024-08-29T04:39:16.121656Z",
+        "2024-09-02T21:00:45.355914Z",
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "escalade",
+      "version": "3.2.0",
+      "publishedAt": "2024-08-29T22:59:36Z",
+      "cachedPublishedAt": "2024-08-29T22:59:36.690Z",
+      "seenIn": [
+        "2024-09-02T21:00:45.355914Z",
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "eslint-scope",
+      "version": "5.1.1",
+      "publishedAt": "2020-09-12T18:29:01Z",
+      "cachedPublishedAt": "2020-09-12T18:29:01.228Z",
+      "seenIn": [
+        "2024-08-19T21:00:43.354481Z",
+        "2024-08-29T04:39:16.121656Z",
+        "2024-09-02T21:00:45.355914Z",
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "esrecurse",
+      "version": "4.3.0",
+      "publishedAt": "2020-08-31T18:21:44Z",
+      "cachedPublishedAt": "2020-08-31T18:21:44.794Z",
+      "seenIn": [
+        "2024-08-19T21:00:43.354481Z",
+        "2024-08-29T04:39:16.121656Z",
+        "2024-09-02T21:00:45.355914Z",
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "estraverse",
+      "version": "4.3.0",
+      "publishedAt": "2019-08-13T22:08:56Z",
+      "cachedPublishedAt": "2019-08-13T22:08:56.155Z",
+      "seenIn": [
+        "2024-08-19T21:00:43.354481Z",
+        "2024-08-29T04:39:16.121656Z",
+        "2024-09-02T21:00:45.355914Z",
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "estraverse",
+      "version": "5.2.0",
+      "publishedAt": "2020-08-05T15:55:30Z",
+      "cachedPublishedAt": "2020-08-05T15:55:30.448Z",
+      "seenIn": [
+        "2024-08-19T21:00:43.354481Z",
+        "2024-08-29T04:39:16.121656Z",
+        "2024-09-02T21:00:45.355914Z",
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "picocolors",
+      "version": "1.0.1",
+      "publishedAt": "2024-05-14T02:44:16Z",
+      "cachedPublishedAt": "2024-05-14T02:44:16.014Z",
+      "seenIn": [
+        "2024-08-19T21:00:43.354481Z",
+        "2024-08-29T04:39:16.121656Z",
+        "2024-09-02T21:00:45.355914Z",
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "picocolors",
+      "version": "1.1.0",
+      "publishedAt": "2024-09-02T23:46:31Z",
+      "cachedPublishedAt": "2024-09-02T23:46:31.018Z",
+      "seenIn": [
+        "2024-09-02T21:00:45.355914Z",
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    },
+    {
+      "name": "webpack",
+      "version": "5.94.0",
+      "publishedAt": "2024-08-22T13:04:22Z",
+      "cachedPublishedAt": "2024-08-22T13:04:22.119Z",
+      "seenIn": [
+        "2024-08-29T04:39:16.121656Z",
+        "2024-09-02T21:00:45.355914Z",
+        "2024-09-09T21:00:43.146231Z"
+      ]
+    }
+  ],
+  "comparedGraphRoots": [
+    {
+      "snapshot": "2024-08-29T04:39:16.121656Z",
+      "edges": 106,
+      "directEdges": 23,
+      "sameDirectRequirements": true
+    },
+    {
+      "snapshot": "2024-09-02T21:00:45.355914Z",
+      "edges": 106,
+      "directEdges": 23,
+      "sameDirectRequirements": true
+    },
+    {
+      "snapshot": "2024-09-09T21:00:43.146231Z",
+      "edges": 106,
+      "directEdges": 23,
+      "sameDirectRequirements": true
+    }
+  ],
+  "checkedBoundaries": [
+    {
+      "cutoff": "2024-09-05T06:48:30.650Z",
+      "count": "6100319326700522532132698468009238205562880"
+    },
+    {
+      "cutoff": "2024-09-05T06:48:31.649Z",
+      "count": "6100319326700522532132698468009238205562880"
+    },
+    {
+      "cutoff": "2024-09-05T06:48:31.650Z",
+      "count": "6164073683288423466858458038794558269030400"
+    },
+    {
+      "cutoff": "2024-09-06T06:02:27.831Z",
+      "count": "6184188708557271784156744093862017514864640"
+    },
+    {
+      "cutoff": "2024-09-06T06:02:27.832Z",
+      "count": "6204303733826120101455030148929476760698880"
+    },
+    {
+      "cutoff": "2024-09-06T06:03:00.000Z",
+      "count": "6204303733826120101455030148929476760698880"
+    },
+    {
+      "cutoff": "2024-09-06T06:48:39.266Z",
+      "count": "6204303733826120101455030148929476760698880"
+    },
+    {
+      "cutoff": "2024-09-06T06:48:39.267Z",
+      "count": "6268507825325604165830823522153397726740480"
+    }
+  ]
+}

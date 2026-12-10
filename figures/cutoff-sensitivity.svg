@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660" role="img" aria-labelledby="title desc">
+<title id="title">Publication cutoff and webpack 5.94.0 dependency-tree count</title>
+<desc id="desc">The upper plot shows release steps from 22 August to 10 September 2024. The lower plot shows the matching interval starting 5 September at 06:48:31.650 UTC and ending just before 6 September at 06:48:39.267 UTC.</desc>
+<rect width="900" height="660" fill="#ffffff"/>
+<g font-family="sans-serif" font-size="13" fill="#233444">
+<text x="76" y="42" font-size="23" font-weight="bold">webpack 5.94.0 tree count by publication cutoff</text>
+<text x="76" y="68">Assignments in units of 10⁴²</text>
+<rect x="591" y="53" width="20" height="12" fill="#f4dfa0"/>
+<text x="619" y="64">Rounds to 6.2 × 10⁴²</text>
+<rect x="76" y="121.28" width="754" height="3.90" fill="#f4dfa0"/>
+<path d="M76,287.19H830" stroke="#dbe1e6"/>
+<text x="66" y="291.19" text-anchor="end">2</text>
+<path d="M76,248.15H830" stroke="#dbe1e6"/>
+<text x="66" y="252.15" text-anchor="end">3</text>
+<path d="M76,209.12H830" stroke="#dbe1e6"/>
+<text x="66" y="213.12" text-anchor="end">4</text>
+<path d="M76,170.08H830" stroke="#dbe1e6"/>
+<text x="66" y="174.08" text-anchor="end">5</text>
+<path d="M76,131.04H830" stroke="#dbe1e6"/>
+<text x="66" y="135.04" text-anchor="end">6</text>
+<path d="M76,92.00H830" stroke="#dbe1e6"/>
+<text x="66" y="96.00" text-anchor="end">7</text>
+<path d="M93.64,295v5" stroke="#526271"/>
+<text x="93.64" y="317" text-anchor="middle">22 Aug</text>
+<path d="M209.91,295v5" stroke="#526271"/>
+<text x="209.91" y="317" text-anchor="middle">26 Aug</text>
+<path d="M364.93,295v5" stroke="#526271"/>
+<text x="364.93" y="317" text-anchor="middle">30 Aug</text>
+<path d="M519.96,295v5" stroke="#526271"/>
+<text x="519.96" y="317" text-anchor="middle">3 Sep</text>
+<path d="M674.98,295v5" stroke="#526271"/>
+<text x="674.98" y="317" text-anchor="middle">7 Sep</text>
+<path d="M791.24,295v5" stroke="#526271"/>
+<text x="791.24" y="317" text-anchor="middle">10 Sep</text>
+<path d="M76,92V295H830" fill="none" stroke="#526271"/>
+<path d="M76,285.24H182.12V284.39H226.29V284.31H226.30V284.27H288.16V284.03H288.17V283.79H288.17V283.72H363.31V222.63H374.28V221.11H375.93V219.59H462.11V219.17H462.12V218.74H462.12V218.60H519.59V131.28H559.47V130.60H559.48V129.93H559.49V129.70H559.49V129.59H593.59V128.91H593.60V128.24H593.61V128.01H593.61V127.90H600.76V127.12H608.46V124.63H626.60V123.85H645.98V123.06H647.22V120.56H658.89V119.76H671.81V118.97H757.35V116.44H769.06V104.60H797.37V101.95H820.38V101.10H830" fill="none" stroke="#135c73" stroke-width="3"/>
+<text x="76" y="375" font-size="17" font-weight="bold">Rounding interval, 5–6 September 2024</text>
+<rect x="76" y="435.11" width="754" height="82.22" fill="#f4dfa0"/>
+<rect x="98.59" y="394" width="670.28" height="185" fill="#17605c" fill-opacity=".10"/>
+<path d="M76,558.44H830" stroke="#dbe1e6"/>
+<text x="66" y="562.44" text-anchor="end">6.1</text>
+<path d="M76,517.33H830" stroke="#dbe1e6"/>
+<text x="66" y="521.33" text-anchor="end">6.15</text>
+<path d="M76,476.22H830" stroke="#dbe1e6"/>
+<text x="66" y="480.22" text-anchor="end">6.2</text>
+<path d="M76,435.11H830" stroke="#dbe1e6"/>
+<text x="66" y="439.11" text-anchor="end">6.25</text>
+<path d="M76,394.00H830" stroke="#dbe1e6"/>
+<text x="66" y="398.00" text-anchor="end">6.3</text>
+<path d="M76.00,579v5" stroke="#526271"/>
+<text x="76.00" y="601" text-anchor="middle">5 Sep 06:00</text>
+<path d="M243.56,579v5" stroke="#526271"/>
+<text x="243.56" y="601" text-anchor="middle">12:00</text>
+<path d="M411.11,579v5" stroke="#526271"/>
+<text x="411.11" y="601" text-anchor="middle">18:00</text>
+<path d="M578.67,579v5" stroke="#526271"/>
+<text x="578.67" y="601" text-anchor="middle">6 Sep 00:00</text>
+<path d="M746.22,579v5" stroke="#526271"/>
+<text x="746.22" y="601" text-anchor="middle">06:00</text>
+<path d="M830.00,579v5" stroke="#526271"/>
+<text x="830.00" y="601" text-anchor="middle">09:00</text>
+<path d="M76,394V579H830" fill="none" stroke="#526271"/>
+<path d="M76,558.18H98.59V505.76H412.24V489.22H747.37V472.68H768.87V419.89H830" fill="none" stroke="#135c73" stroke-width="3"/>
+<path d="M98.59,394V579" fill="none" stroke="#17605c" stroke-dasharray="4 4"/>
+<path d="M768.87,394V579" fill="none" stroke="#17605c" stroke-dasharray="4 4"/>
+<text x="453" y="637" text-anchor="middle">Inclusive publication cutoff (UTC)</text>
+</g>
+</svg>

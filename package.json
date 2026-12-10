@@ -1,0 +1,18 @@
+{
+  "name": "webpack-dependency-reproduction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Count rooted dependency-occurrence assignments on a frozen npm metadata snapshot.",
+  "scripts": {
+    "test": "node --test test/model.test.js",
+    "reproduce": "node scripts/reproduce.js",
+    "count": "node src/count.js",
+    "scan": "node src/release-deltas.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "semver": "7.6.3"
+  }
+}

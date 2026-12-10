@@ -1,0 +1,1 @@
+{"name":"@webpack-contrib/schema-utils","versions":{"1.0.0-beta.0":{"deps":{"ajv":"^6.1.0","ajv-keywords":"^3.1.0","chalk":"^2.3.2","strip-ansi":"^4.0.0","text-table":"^0.2.0","webpack-log":"^1.1.2"},"peer":{"webpack":"^3.0.0 || ^4.0.0"},"optional":{},"bundled":[],"time":"2018-04-02T04:23:10.386Z"}}}

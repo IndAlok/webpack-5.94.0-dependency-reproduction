@@ -1,0 +1,324 @@
+{
+  "auditDateUtc": "2026-12-10",
+  "environment": {
+    "os": "Debian GNU/Linux 13 (trixie)",
+    "architecture": "x86_64",
+    "node": "26.14.0",
+    "npm": "11.21.3",
+    "nodeSemver": "7.6.3"
+  },
+  "scientificClaim": "Numerical agreement to two significant figures under the declared model and frozen data. The original graph identity, cutoff and input snapshot are not established.",
+  "paper": {
+    "doi": "10.1145/3723000",
+    "onlinePublisherProbe": "HTTP 403 on 2026-12-10; no simulated fresh reading",
+    "priorReaderObservation": "2026-12-08, page 6 of 21",
+    "rootRequirementsInRecordedFigure3AgreeWithFrozenRoot": true
+  },
+  "scope": {
+    "root": "webpack@5.94.0",
+    "rootPublishedAt": "2024-08-22T13:04:22.119Z",
+    "rootRegular": 23,
+    "rootDevelopment": 78,
+    "rootPeers": 0,
+    "rootOptional": 0,
+    "cachedPackageRecords": 214
+  },
+  "freshReplay": {
+    "inputFilesWithMatchedSHA256": 283,
+    "compactRecordsRecheckedAfterRun": 214,
+    "generatedDigestsVerified": 77,
+    "unitTestsPassed": 22,
+    "unitTestsSkipped": 0,
+    "legacyCorrectedExactCountPairsMatched": 13,
+    "legacyMetadataFetches": 0,
+    "archivedDailyRowsChecked": 22,
+    "archivedHourlyOrMinuteRecordsChecked": 25,
+    "archivedSensitivityRowsCompared": 64,
+    "sensitivityRowsReevaluatedByCorrectedImplementation": 56,
+    "archivedBoundaryOutcomesChecked": 8,
+    "correctedSensitiveVariantMismatchCount": 0,
+    "timestampsValidatedInFullReferenceClosure": 10565
+  },
+  "independentVerifier": {
+    "scope": "Second algorithm under same frozen records and SemVer library; package-name union is acyclic at each checked baseline sample, allowing exact per-requirement memoization without ancestor context",
+    "samples": [
+      {
+        "label": "august-31-end-of-day",
+        "cutoff": "2024-08-31T23:59:59.000Z",
+        "count": "3731688589066258498963649888630437262131200",
+        "inside": false,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "electron-to-chromium-at",
+        "cutoff": "2024-09-06T06:02:27.832Z",
+        "count": "6204303733826120101455030148929476760698880",
+        "inside": true,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "electron-to-chromium-before",
+        "cutoff": "2024-09-06T06:02:27.831Z",
+        "count": "6184188708557271784156744093862017514864640",
+        "inside": true,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "escalade-at",
+        "cutoff": "2024-08-29T22:59:36.690Z",
+        "count": "3653927507168110175110513878637759829114880",
+        "inside": false,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "escalade-before",
+        "cutoff": "2024-08-29T22:59:36.689Z",
+        "count": "2089072935430093322489623372146010258145280",
+        "inside": false,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "picocolors-at",
+        "cutoff": "2024-09-02T23:46:31.018Z",
+        "count": "5993895546939351940290462103807743366266880",
+        "inside": false,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "picocolors-before",
+        "cutoff": "2024-09-02T23:46:31.017Z",
+        "count": "3757000430271165291107783172758744491622400",
+        "inside": false,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "rounding-end-at",
+        "cutoff": "2024-09-06T06:48:39.267Z",
+        "count": "6268507825325604165830823522153397726740480",
+        "inside": false,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "rounding-end-before",
+        "cutoff": "2024-09-06T06:48:39.266Z",
+        "count": "6204303733826120101455030148929476760698880",
+        "inside": true,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "rounding-start-at",
+        "cutoff": "2024-09-05T06:48:31.650Z",
+        "count": "6164073683288423466858458038794558269030400",
+        "inside": true,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "rounding-start-before",
+        "cutoff": "2024-09-05T06:48:31.649Z",
+        "count": "6100319326700522532132698468009238205562880",
+        "inside": false,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "september-5-end-of-day",
+        "cutoff": "2024-09-05T23:59:59.000Z",
+        "count": "6184188708557271784156744093862017514864640",
+        "inside": true,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      },
+      {
+        "label": "september-6-0603",
+        "cutoff": "2024-09-06T06:03:00.000Z",
+        "count": "6204303733826120101455030148929476760698880",
+        "inside": true,
+        "strictGlobalCount": "0",
+        "acyclic": true
+      }
+    ]
+  },
+  "releaseScan": {
+    "from": "2024-08-22T13:04:22.119Z",
+    "through": "2024-09-10T23:59:59.000Z",
+    "reachableNames": 77,
+    "eventInstants": 36,
+    "bandLowerInclusive": "6150000000000000000000000000000000000000000",
+    "bandUpperExclusive": "6250000000000000000000000000000000000000000",
+    "interval": {
+      "inclusiveStart": "2024-09-05T06:48:31.650Z",
+      "exclusiveEnd": "2024-09-06T06:48:39.267Z"
+    },
+    "durationMilliseconds": 86407617,
+    "eventsAtBoundariesAndInsideCheckpoint": [
+      {
+        "timestamp": "2024-09-05T06:48:31.650Z",
+        "releases": [
+          "caniuse-lite@1.0.30001657"
+        ],
+        "before": "6100319326700522532132698468009238205562880",
+        "after": "6164073683288423466858458038794558269030400"
+      },
+      {
+        "timestamp": "2024-09-06T06:02:27.832Z",
+        "releases": [
+          "electron-to-chromium@1.5.16"
+        ],
+        "before": "6184188708557271784156744093862017514864640",
+        "after": "6204303733826120101455030148929476760698880"
+      },
+      {
+        "timestamp": "2024-09-06T06:48:39.267Z",
+        "releases": [
+          "caniuse-lite@1.0.30001658"
+        ],
+        "before": "6204303733826120101455030148929476760698880",
+        "after": "6268507825325604165830823522153397726740480"
+      }
+    ]
+  },
+  "variantEvidence": {
+    "august31": {
+      "base": {
+        "count": "3731688589066258498963649888630437262131200",
+        "basis": "verified against corrected counter"
+      },
+      "peer": {
+        "count": "140995494540512808478859276982490845684532720435200",
+        "basis": "verified against corrected counter"
+      },
+      "prerelease": {
+        "count": "7771629435473236975878928948721662663065600",
+        "basis": "verified against corrected counter"
+      },
+      "sharedOnce": {
+        "count": "48206168659280740545569341440",
+        "basis": "saved traversal-order heuristic, not recomputed by corrected counter"
+      }
+    },
+    "strictGlobalConstraint": {
+      "eslintScope": {
+        "esrecurse": "^4.3.0",
+        "estraverse": "^4.1.1"
+      },
+      "esrecurseCandidates": [
+        "4.3.0"
+      ],
+      "esrecurse": {
+        "estraverse": "^5.2.0"
+      },
+      "estraverse4": [
+        "4.1.1",
+        "4.2.0",
+        "4.3.0"
+      ],
+      "estraverse5": [
+        "5.2.0",
+        "5.3.0"
+      ],
+      "overlap": [],
+      "legacyModelB": "0",
+      "correctedFlat": "0"
+    },
+    "firstDevelopmentRequirementOnly": {
+      "checkedDevDependencies": 1,
+      "totalDevDependencies": 78,
+      "name": "@babel/core",
+      "range": "^7.24.7",
+      "subtree": "699195888998394207160982407996974655839749626992970874489621348462310952314830556692345278955520000000000000000",
+      "productWithBase": "4338023664788610589250751906642421837933638371628837194724081442411161505057749889931112264453950209623850703794937737162979182271633817600000000000000000",
+      "log10": 110.84459886615015,
+      "cycleCuts": 0
+    }
+  },
+  "liveNpm": {
+    "source": "https://registry.npmjs.org",
+    "retrievedBetween": [
+      "2026-12-10T12:24:37.579Z",
+      "2026-12-10T12:24:38.749Z"
+    ],
+    "selectedVersionPairs": 13,
+    "matchingTimestampsAndRegularMaps": 13,
+    "rootFieldsAgree": true
+  },
+  "liveDepsDev": {
+    "source": "https://api.deps.dev/v3/systems/npm/packages/",
+    "retrievedBetween": [
+      "2026-12-10T12:24:40.307Z",
+      "2026-12-10T12:25:59.118Z"
+    ],
+    "packagesAtCutoff": "2024-08-31T23:59:59.000Z",
+    "requirementsAtCutoff": "2024-09-06T06:48:39.267Z",
+    "referencePackageNames": 74,
+    "requirementNames": 77,
+    "requirementRecords": 2676,
+    "regularPeerOptionalMapsMatched": 2676,
+    "packageSetsDiffering": 0,
+    "comparedTimestamps": 9019,
+    "sameTimestampSecond": 9019,
+    "exactTimestampMatches": 10,
+    "priorExactMillisecondMatches": {
+      "2026-12-08": 10,
+      "2026-12-09": 10
+    },
+    "finalHttpStatusCounts": {
+      "200": 2750
+    },
+    "interpretation": "Current responses verify present agreement only; cannot establish ingestion on a historical date."
+  },
+  "historicalBigQuery": {
+    "mode": "Offline replay of saved 2026-12-08 query outputs, not a new live query",
+    "snapshots": [
+      {
+        "label": "2024-08-19T21:00:43.354481Z",
+        "rows": 9087,
+        "futureLabelled": []
+      },
+      {
+        "label": "2024-08-29T04:39:16.121656Z",
+        "rows": 9099,
+        "futureLabelled": []
+      },
+      {
+        "label": "2024-09-02T21:00:45.355914Z",
+        "rows": 9107,
+        "futureLabelled": [
+          [
+            "picocolors",
+            "1.1.0",
+            "2024-09-02T23:46:31.018Z"
+          ]
+        ]
+      },
+      {
+        "label": "2024-09-09T21:00:43.146231Z",
+        "rows": 9125,
+        "futureLabelled": []
+      }
+    ],
+    "totalExportRows": 36418,
+    "packageNames": 77,
+    "resolvedGraphsWith23MatchingDirectRequirements": 3,
+    "requirementPartitionCoverage": {
+      "earliest": "2026-01-05",
+      "latest": "2026-11-30",
+      "targetDateRange": [
+        "2024-08-19",
+        "2024-09-09"
+      ],
+      "partitionsInTargetRange": 0,
+      "rowsInTargetRange": 0
+    },
+    "interpretation": "Aggregates/fingerprints confirm selected membership and whole-second comparisons subject to one future-labelled version. No complete 2024 transitive requirement manifests."
+  }
+}
