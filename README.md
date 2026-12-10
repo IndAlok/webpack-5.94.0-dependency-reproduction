@@ -4,6 +4,8 @@ Josie Anugerah and Eve Martin-Jones report that webpack 5.94.0 has about **6.2 �
 
 This independent reproduction obtains **6.2 × 10⁴² to two significant figures** by allowing each occurrence of a regular dependency to choose a version independently. With the included data, the count rounds to that value for **24 hours and 7.617 seconds**: from **5 September 2024 at 06:48:31.650 UTC** (inclusive) to **6 September at 06:48:39.267 UTC** (exclusive). This recovers the printed number, **not** the article’s exact algorithm, snapshot or cutoff.
 
+[Read the illustrated study (PDF)](presentation/webpack-dependency-count.pdf) · [Editable PowerPoint](presentation/webpack-dependency-count.pptx) · [Page-by-page source map](presentation/README.md)
+
 ## What counts as one possibility?
 
 If two packages both depend on the same library, one may select version 4 while the other selects version 5, provided each satisfies its own declared range. Two trees differ whenever at least one such choice differs. A release is eligible only if npm records it as published by the chosen cutoff. The result is a count of **version assignments**, not of distinct lockfiles or physical installations. Requiring just one version per package name gives **zero** at every checked cutoff: two requirements on `estraverse` are incompatible. The [method](docs/method.md) works through a seven-assignment example and the real `estraverse` conflict.
